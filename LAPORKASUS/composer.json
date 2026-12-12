@@ -1,0 +1,13 @@
+{
+    "name": "ekalisa/laporkasus-sekolah",
+    "description": "Sistem Informasi Pelaporan Kasus & Bimbingan Konseling Sekolah",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
